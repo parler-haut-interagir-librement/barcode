@@ -6,6 +6,18 @@ All notable changes to `phil/barcode` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.0-alpha - 2026-12-15
+
+### Added
+
+- `ElementString::suspectedLostSeparators()`: the elements of variable length whose value may have swallowed the
+  elements after it, their FNC1 lost — the end of the value reads as elements the code lacks, and what remains is still
+  a value of its identifier —, a warning to show before the code is used, never a refusal.
+
+### Changed
+
+- Accepts `phil/url` 0.2, the minor version its main branch opens, as well as 0.1.6.
+
 ## 0.1.0-alpha - 2026-12-08
 
 ### Added
